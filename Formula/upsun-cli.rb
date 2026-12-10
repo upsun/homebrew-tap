@@ -5,14 +5,14 @@
 class UpsunCli < Formula
   desc "Upsun CLI"
   homepage "https://docs.upsun.com/anchors/cli/"
-  version "5.19.0"
+  version "5.19.1"
   license "MIT"
 
   depends_on "git" => :optional
 
   on_macos do
-    url "https://github.com/upsun/cli/releases/download/v5.19.0/upsun_5.19.0_darwin_all.tar.gz"
-    sha256 "f0911a501eb8d08a3f1c9c07286c1daef44ab45aaac32d7fc9d4e36db9671b97"
+    url "https://github.com/upsun/cli/releases/download/v5.19.1/upsun_5.19.1_darwin_all.tar.gz"
+    sha256 "d0031e27a8341ac776b288b0342287bd0662f0dc6d443739d22d352efdbe3304"
 
     def install
       bin.install "upsun"
@@ -22,16 +22,16 @@ class UpsunCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/upsun/cli/releases/download/v5.19.0/upsun_5.19.0_linux_amd64.tar.gz"
-      sha256 "ac67fbe099edbec50a3d4537c2178961519b7e515ea7e7c4de66def3fceee1a7"
+      url "https://github.com/upsun/cli/releases/download/v5.19.1/upsun_5.19.1_linux_amd64.tar.gz"
+      sha256 "76457242dcc86b6fde70112a703e4036b58019948cc3cb38102f215a4c4d45c9"
       def install
         bin.install "upsun"
         generate_completions_from_executable(bin/"upsun", "completion", shells: [:bash, :zsh])
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/upsun/cli/releases/download/v5.19.0/upsun_5.19.0_linux_arm64.tar.gz"
-      sha256 "c48b262303bfa8e8adfc434288fc21813ff3232872d2025ac4b2566193aeb53b"
+      url "https://github.com/upsun/cli/releases/download/v5.19.1/upsun_5.19.1_linux_arm64.tar.gz"
+      sha256 "8d0b265b696762549826844d3fc8c07aa38e85f52b3697812aed70c13a70bb27"
       def install
         bin.install "upsun"
         generate_completions_from_executable(bin/"upsun", "completion", shells: [:bash, :zsh])
