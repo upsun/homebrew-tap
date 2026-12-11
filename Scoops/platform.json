@@ -1,12 +1,12 @@
 {
-    "version": "5.19.1",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/upsun/cli/releases/download/v5.19.1/platform_5.19.1_windows_amd64.zip",
+            "url": "https://github.com/upsun/cli/releases/download/v1.0.0/platform_1.0.0_windows_amd64.zip",
             "bin": [
                 "platform.exe"
             ],
-            "hash": "cf6de9e7e2f922d30b2ffec4681e0e3a78c01ab976d6e764c15ad8ccd0eb3532"
+            "hash": "ceb4d6b90664372b24b59f79da2abab7e5e64edcf41df5d688cbe5556751c416"
         }
     },
     "homepage": "https://docs.upsun.com/anchors/fixed/cli/",
