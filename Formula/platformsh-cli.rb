@@ -5,14 +5,14 @@
 class PlatformshCli < Formula
   desc "Platform.sh CLI"
   homepage "https://docs.upsun.com/anchors/fixed/cli/"
-  version "5.19.1"
+  version "1.0.0"
   license "MIT"
 
   depends_on "git" => :optional
 
   on_macos do
-    url "https://github.com/upsun/cli/releases/download/v5.19.1/platform_5.19.1_darwin_all.tar.gz"
-    sha256 "4684467ed0a8cbdfca8ddd5a35d0de19c948079fe39eddb6d694b6da7b4261a0"
+    url "https://github.com/upsun/cli/releases/download/v1.0.0/platform_1.0.0_darwin_all.tar.gz"
+    sha256 "8035d0b081d8b73bb15e9ef1434d473e358d7d5e28afabb8102beeb8caeb2ed3"
 
     def install
       bin.install "platform"
@@ -22,16 +22,16 @@ class PlatformshCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/upsun/cli/releases/download/v5.19.1/platform_5.19.1_linux_amd64.tar.gz"
-      sha256 "59262b1119fafdbc9b287aca673ee1d085bd5fb62cfc97acfb6739d54f1324cd"
+      url "https://github.com/upsun/cli/releases/download/v1.0.0/platform_1.0.0_linux_amd64.tar.gz"
+      sha256 "68058604c23d98d651836405a65ac40adc8890ddd7d525d684286cfe5828c7f2"
       def install
         bin.install "platform"
         generate_completions_from_executable(bin/"platform", "completion", shells: [:bash, :zsh])
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/upsun/cli/releases/download/v5.19.1/platform_5.19.1_linux_arm64.tar.gz"
-      sha256 "36c39b5f29f197eb09cf7f5798323f7c87abebf4fbc5dbd83ad01dab3e6ad280"
+      url "https://github.com/upsun/cli/releases/download/v1.0.0/platform_1.0.0_linux_arm64.tar.gz"
+      sha256 "80d281dcac80ef9744fd4371b52fd09f49ff85516a4f4e32fd98089ae8822d2d"
       def install
         bin.install "platform"
         generate_completions_from_executable(bin/"platform", "completion", shells: [:bash, :zsh])
